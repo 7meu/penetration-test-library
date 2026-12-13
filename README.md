@@ -243,3 +243,20 @@ My (partial) methodology for offensive security / penetration testing, covering 
     - [host-header-attacks.md](Notes/33.%20HTTP%20Attacks/host-header-attacks.md)
     - [session-puzzling.md](Notes/33.%20HTTP%20Attacks/session-puzzling.md)
     - [web-cache-poisoning.md](Notes/33.%20HTTP%20Attacks/web-cache-poisoning.md)
+  - **34. Request Smuggling, CRLF & HTTP_2**
+    - **CRLF Injection**
+      - [log-injection.md](Notes/34.%20Request%20Smuggling%2C%20CRLF%20%26%20HTTP_2/CRLF%20Injection/log-injection.md)
+      - [http-response-splitting.md](Notes/34.%20Request%20Smuggling%2C%20CRLF%20%26%20HTTP_2/CRLF%20Injection/http-response-splitting.md)
+      - [smtp-header-injection.md](Notes/34.%20Request%20Smuggling%2C%20CRLF%20%26%20HTTP_2/CRLF%20Injection/smtp-header-injection.md)
+      - [prevention.md](Notes/34.%20Request%20Smuggling%2C%20CRLF%20%26%20HTTP_2/CRLF%20Injection/prevention.md)
+    - **Request Smuggling**
+      - [cl-te.md](Notes/34.%20Request%20Smuggling%2C%20CRLF%20%26%20HTTP_2/Request%20Smuggling/cl-te.md)
+      - [te-cl.md](Notes/34.%20Request%20Smuggling%2C%20CRLF%20%26%20HTTP_2/Request%20Smuggling/te-cl.md)
+      - [te-te.md](Notes/34.%20Request%20Smuggling%2C%20CRLF%20%26%20HTTP_2/Request%20Smuggling/te-te.md)
+      - [exploitation.md](Notes/34.%20Request%20Smuggling%2C%20CRLF%20%26%20HTTP_2/Request%20Smuggling/exploitation.md)
+      - [tools-prevention.md](Notes/34.%20Request%20Smuggling%2C%20CRLF%20%26%20HTTP_2/Request%20Smuggling/tools-prevention.md)
+    - **HTTP_2 Downgrading**
+      - [downgrading.md](Notes/34.%20Request%20Smuggling%2C%20CRLF%20%26%20HTTP_2/HTTP_2%20Downgrading/downgrading.md)
+      - [further-vulnerabilities.md](Notes/34.%20Request%20Smuggling%2C%20CRLF%20%26%20HTTP_2/HTTP_2%20Downgrading/further-vulnerabilities.md)
+      - [tools-prevention.md](Notes/34.%20Request%20Smuggling%2C%20CRLF%20%26%20HTTP_2/HTTP_2%20Downgrading/tools-prevention.md)
+    - [field-notes.md](Notes/34.%20Request%20Smuggling%2C%20CRLF%20%26%20HTTP_2/field-notes.md)
