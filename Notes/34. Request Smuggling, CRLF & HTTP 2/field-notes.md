@@ -1,7 +1,5 @@
 # Field Notes - Desync Debugging
 
-Workflow and traps from grinding these labs; the techniques themselves are in the topic files.
-
 ## Chunked framing (the #1 time-sink)
 
 ```

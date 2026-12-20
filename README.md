@@ -243,20 +243,44 @@ My (partial) methodology for offensive security / penetration testing, covering 
     - [host-header-attacks.md](Notes/33.%20HTTP%20Attacks/host-header-attacks.md)
     - [session-puzzling.md](Notes/33.%20HTTP%20Attacks/session-puzzling.md)
     - [web-cache-poisoning.md](Notes/33.%20HTTP%20Attacks/web-cache-poisoning.md)
-  - **34. Request Smuggling, CRLF & HTTP_2**
+  - **34. Request Smuggling, CRLF & HTTP 2**
     - **CRLF Injection**
-      - [log-injection.md](Notes/34.%20Request%20Smuggling%2C%20CRLF%20%26%20HTTP_2/CRLF%20Injection/log-injection.md)
-      - [http-response-splitting.md](Notes/34.%20Request%20Smuggling%2C%20CRLF%20%26%20HTTP_2/CRLF%20Injection/http-response-splitting.md)
-      - [smtp-header-injection.md](Notes/34.%20Request%20Smuggling%2C%20CRLF%20%26%20HTTP_2/CRLF%20Injection/smtp-header-injection.md)
-      - [prevention.md](Notes/34.%20Request%20Smuggling%2C%20CRLF%20%26%20HTTP_2/CRLF%20Injection/prevention.md)
+      - [log-injection.md](Notes/34.%20Request%20Smuggling%2C%20CRLF%20%26%20HTTP%202/CRLF%20Injection/log-injection.md)
+      - [http-response-splitting.md](Notes/34.%20Request%20Smuggling%2C%20CRLF%20%26%20HTTP%202/CRLF%20Injection/http-response-splitting.md)
+      - [smtp-header-injection.md](Notes/34.%20Request%20Smuggling%2C%20CRLF%20%26%20HTTP%202/CRLF%20Injection/smtp-header-injection.md)
+      - [prevention.md](Notes/34.%20Request%20Smuggling%2C%20CRLF%20%26%20HTTP%202/CRLF%20Injection/prevention.md)
     - **Request Smuggling**
-      - [cl-te.md](Notes/34.%20Request%20Smuggling%2C%20CRLF%20%26%20HTTP_2/Request%20Smuggling/cl-te.md)
-      - [te-cl.md](Notes/34.%20Request%20Smuggling%2C%20CRLF%20%26%20HTTP_2/Request%20Smuggling/te-cl.md)
-      - [te-te.md](Notes/34.%20Request%20Smuggling%2C%20CRLF%20%26%20HTTP_2/Request%20Smuggling/te-te.md)
-      - [exploitation.md](Notes/34.%20Request%20Smuggling%2C%20CRLF%20%26%20HTTP_2/Request%20Smuggling/exploitation.md)
-      - [tools-prevention.md](Notes/34.%20Request%20Smuggling%2C%20CRLF%20%26%20HTTP_2/Request%20Smuggling/tools-prevention.md)
-    - **HTTP_2 Downgrading**
-      - [downgrading.md](Notes/34.%20Request%20Smuggling%2C%20CRLF%20%26%20HTTP_2/HTTP_2%20Downgrading/downgrading.md)
-      - [further-vulnerabilities.md](Notes/34.%20Request%20Smuggling%2C%20CRLF%20%26%20HTTP_2/HTTP_2%20Downgrading/further-vulnerabilities.md)
-      - [tools-prevention.md](Notes/34.%20Request%20Smuggling%2C%20CRLF%20%26%20HTTP_2/HTTP_2%20Downgrading/tools-prevention.md)
-    - [field-notes.md](Notes/34.%20Request%20Smuggling%2C%20CRLF%20%26%20HTTP_2/field-notes.md)
+      - [cl-te.md](Notes/34.%20Request%20Smuggling%2C%20CRLF%20%26%20HTTP%202/Request%20Smuggling/cl-te.md)
+      - [te-cl.md](Notes/34.%20Request%20Smuggling%2C%20CRLF%20%26%20HTTP%202/Request%20Smuggling/te-cl.md)
+      - [te-te.md](Notes/34.%20Request%20Smuggling%2C%20CRLF%20%26%20HTTP%202/Request%20Smuggling/te-te.md)
+      - [exploitation.md](Notes/34.%20Request%20Smuggling%2C%20CRLF%20%26%20HTTP%202/Request%20Smuggling/exploitation.md)
+      - [tools-prevention.md](Notes/34.%20Request%20Smuggling%2C%20CRLF%20%26%20HTTP%202/Request%20Smuggling/tools-prevention.md)
+    - **HTTP 2 Downgrading**
+      - [downgrading.md](Notes/34.%20Request%20Smuggling%2C%20CRLF%20%26%20HTTP%202/HTTP%202%20Downgrading/downgrading.md)
+      - [further-vulnerabilities.md](Notes/34.%20Request%20Smuggling%2C%20CRLF%20%26%20HTTP%202/HTTP%202%20Downgrading/further-vulnerabilities.md)
+      - [tools-prevention.md](Notes/34.%20Request%20Smuggling%2C%20CRLF%20%26%20HTTP%202/HTTP%202%20Downgrading/tools-prevention.md)
+    - [field-notes.md](Notes/34.%20Request%20Smuggling%2C%20CRLF%20%26%20HTTP%202/field-notes.md)
+  - **35. Blind SQL Injection**
+    - **Boolean-based SQLi**
+      - [identifying.md](Notes/35.%20Blind%20SQL%20Injection/Boolean-based%20SQLi/identifying.md)
+      - [oracle-design.md](Notes/35.%20Blind%20SQL%20Injection/Boolean-based%20SQLi/oracle-design.md)
+      - [extracting-data.md](Notes/35.%20Blind%20SQL%20Injection/Boolean-based%20SQLi/extracting-data.md)
+      - [optimizing.md](Notes/35.%20Blind%20SQL%20Injection/Boolean-based%20SQLi/optimizing.md)
+    - **Time-based SQLi**
+      - [identifying.md](Notes/35.%20Blind%20SQL%20Injection/Time-based%20SQLi/identifying.md)
+      - [oracle-design.md](Notes/35.%20Blind%20SQL%20Injection/Time-based%20SQLi/oracle-design.md)
+      - [data-extraction.md](Notes/35.%20Blind%20SQL%20Injection/Time-based%20SQLi/data-extraction.md)
+      - [oob-dns.md](Notes/35.%20Blind%20SQL%20Injection/Time-based%20SQLi/oob-dns.md)
+    - **MSSQL-Specific Attacks**
+      - [file-read.md](Notes/35.%20Blind%20SQL%20Injection/MSSQL-Specific%20Attacks/file-read.md)
+      - [netntlm.md](Notes/35.%20Blind%20SQL%20Injection/MSSQL-Specific%20Attacks/netntlm.md)
+      - [rce.md](Notes/35.%20Blind%20SQL%20Injection/MSSQL-Specific%20Attacks/rce.md)
+    - [tools.md](Notes/35.%20Blind%20SQL%20Injection/tools.md)
+    - [mitigation.md](Notes/35.%20Blind%20SQL%20Injection/mitigation.md)
+    - [field-notes.md](Notes/35.%20Blind%20SQL%20Injection/field-notes.md)
+  - **36. Whitebox Pentesting**
+    - [process.md](Notes/36.%20Whitebox%20Pentesting/process.md)
+    - [code-review.md](Notes/36.%20Whitebox%20Pentesting/code-review.md)
+    - [exploitation.md](Notes/36.%20Whitebox%20Pentesting/exploitation.md)
+    - [remediation.md](Notes/36.%20Whitebox%20Pentesting/remediation.md)
+    - [field-notes.md](Notes/36.%20Whitebox%20Pentesting/field-notes.md)
